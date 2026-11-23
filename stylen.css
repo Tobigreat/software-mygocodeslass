@@ -1,0 +1,361 @@
+* =================================
+   1. General Page Styling
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #333333;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =================================
+   2. Header and Navigation
+================================= */
+
+header {
+    background-color: #14213d;
+    color: #ffffff;
+    padding: 30px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    color: #dbeafe;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #fca311;
+}
+
+/* =================================
+   3. Main Content and Sections
+================================= */
+
+main {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    color: #14213d;
+    font-size: 1.7rem;
+    margin-bottom: 15px;
+    border-bottom: 3px solid #fca311;
+    padding-bottom: 8px;
+}
+
+section h3 {
+    color: #14213d;
+    margin: 20px 0 10px;
+}
+
+section p {
+    margin-bottom: 15px;
+}
+
+/* =================================
+   4. Home / Hero Section
+================================= */
+
+.hero {
+    text-align: center;
+    padding: 60px 30px;
+    background-color: #eaf1fb;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    border: none;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #fca311;
+    color: #14213d;
+    padding: 12px 25px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover,
+.btn:focus {
+    background-color: #e18d00;
+}
+
+/* =================================
+   5. About Section
+================================= */
+
+.profile-image {
+    display: block;
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 20px auto;
+    border: 5px solid #eaf1fb;
+}
+
+/* =================================
+   6. Projects Table
+================================= */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    min-width: 600px;
+}
+
+caption {
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 12px;
+    color: #14213d;
+}
+
+th,
+td {
+    padding: 15px;
+    border: 1px solid #dddddd;
+    text-align: left;
+}
+
+thead {
+    background-color: #14213d;
+    color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f2f5fa;
+}
+
+tbody tr:hover {
+    background-color: #eaf1fb;
+}
+
+td a {
+    color: #0759a5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
+
+/* =================================
+   7. Resume and Audio
+================================= */
+
+#resume a {
+    color: #0759a5;
+    font-weight: bold;
+}
+
+audio {
+    width: 100%;
+    max-width: 450px;
+    margin-top: 10px;
+}
+
+/* =================================
+   8. Contact Form
+================================= */
+
+form {
+    max-width: 650px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #14213d;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #0759a5;
+    box-shadow: 0 0 5px rgba(7, 89, 165, 0.2);
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #14213d;
+    color: #ffffff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+button:hover,
+button:focus {
+    background-color: #fca311;
+    color: #14213d;
+}
+
+/* =================================
+   9. AI Code Review
+================================= */
+
+#ai-review {
+    background-color: #eef4fb;
+}
+
+code {
+    background-color: #e5e7eb;
+    padding: 3px 6px;
+    border-radius: 4px;
+    color: #b42318;
+}
+
+/* =================================
+   10. Footer
+================================= */
+
+footer {
+    background-color: #14213d;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* =================================
+   11. Responsive Design
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero h2 {
+        font-size: 1.6rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .container {
+        width: 94%;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    section h2 {
+        font-size: 1.4rem;
+    }
+
+    .profile-image {
+        width: 160px;
+        height: 160px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
