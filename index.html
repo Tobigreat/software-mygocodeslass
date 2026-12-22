@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/style.css" />
+    <script src="js/script.js" defer></script>
+    <title>Shopping Cart</title>
+  </head>
+  <body>
+    <main>
+      <section class="shopping-card-container" aria-labelledby="title">
+        <header>
+          <h1 id="title">Shopping cart</h1>
+          <div class="total-price" aria-live="polite" aria-atomic="true">
+            Total price <span class="total">$0.00</span>
+          </div>
+        </header>
+        <div class="list-products">
+          <!-- Product 1 : baskets -->
+          <div class="card-body">
+            <div class="card">
+              <img
+                src="assets/baskets.webp"
+                class="card-img-top"
+                alt="baskets"
+              />
+              <div class="card-body">
+                <h2 class="card-title">Baskets</h2>
+                <p class="card-text">Leopard-print sneakers</p>
+                <p class="unit-price" data-cents="10000">$100.00</p>
+                <div class="stepper">
+                  <button class="fa-minus-circle" aria-label="Decrease Baskets quantity">−</button>
+                  <span class="quantity">0</span>
+                  <button class="fa-plus-circle" aria-label="Increase Baskets quantity">+</button>
+                </div>
+                <div class="actions">
+                  <button class="fa-trash-alt" aria-label="Remove Baskets">
+                    <img src="assets/delete.webp" width="14" height="14" alt="" /> Remove
+                  </button>
+                  <button class="fa-heart" aria-label="Like Baskets" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true">
+                      <path d="M12 21 3.5 12.4C-2 6.6 6 0 12 6.2 18 0 26 6.6 20.5 12.4Z"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Product 2 : socks -->
+
+          <div class="card-body">
+            <div class="card">
+              <img src="assets/socks.webp" class="card-img-top" alt="socks" />
+              <div class="card-body">
+                <h2 class="card-title">Socks</h2>
+                <p class="card-text">Polka-dot knee socks</p>
+                <p class="unit-price" data-cents="2000">$20.00</p>
+                <div class="stepper">
+                  <button class="fa-minus-circle" aria-label="Decrease Socks quantity">−</button>
+                  <span class="quantity">0</span>
+                  <button class="fa-plus-circle" aria-label="Increase Socks quantity">+</button>
+                </div>
+                <div class="actions">
+                  <button class="fa-trash-alt" aria-label="Remove Socks">
+                    <img src="assets/delete.webp" width="14" height="14" alt="" /> Remove
+                  </button>
+                  <button class="fa-heart" aria-label="Like Socks" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true">
+                      <path d="M12 21 3.5 12.4C-2 6.6 6 0 12 6.2 18 0 26 6.6 20.5 12.4Z"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Product 3 : bag -->
+          <div class="card-body">
+            <div class="card">
+              <img src="assets/bag.webp" class="card-img-top" alt="bag" />
+              <div class="card-body">
+                <h2 class="card-title">Bag</h2>
+                <p class="card-text">Embossed pink backpack</p>
+                <p class="unit-price" data-cents="5000">$50.00</p>
+                <div class="stepper">
+                  <button class="fa-minus-circle" aria-label="Decrease Bag quantity">−</button>
+                  <span class="quantity">0</span>
+                  <button class="fa-plus-circle" aria-label="Increase Bag quantity">+</button>
+                </div>
+                <div class="actions">
+                  <button class="fa-trash-alt" aria-label="Remove Bag">
+                    <img src="assets/delete.webp" width="14" height="14" alt="" /> Remove
+                  </button>
+                  <button class="fa-heart" aria-label="Like Bag" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true">
+                      <path d="M12 21 3.5 12.4C-2 6.6 6 0 12 6.2 18 0 26 6.6 20.5 12.4Z"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="empty" role="status" hidden>Your cart is empty.</p>
+      </section>
+    </main>
+  </body>
+</html>
