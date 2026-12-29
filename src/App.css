@@ -1,0 +1,39 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #07111f, #17375c);
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+
+h1 {
+  color: #facc15;
+  letter-spacing: 2px;
+}
+
+.player-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.player-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4) !important;
+}
+
+.player-card .card-text {
+  margin-bottom: 10px;
+  color: #e2e8f0;
+}
+
+footer {
+  color: #cbd5e1;
+}
